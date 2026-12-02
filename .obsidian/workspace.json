@@ -4,23 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "94b44ff84176f920",
+        "id": "0bb82aed0477d95d",
         "type": "tabs",
         "children": [
           {
-            "id": "cb969f3ecaee3cca",
+            "id": "bab202c682691297",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "ML Deep Learning Math Study Plan.pdf",
-                "page": 1,
-                "left": -8,
-                "top": 846,
-                "zoom": 1.920117726903151
-              },
-              "icon": "lucide-file-text",
-              "title": "ML Deep Learning Math Study Plan"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -181,20 +175,21 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "pdf-plus:PDF++: Toggle auto-copy": false,
-      "pdf-plus:PDF++: Toggle auto-focus": false,
-      "pdf-plus:PDF++: Toggle auto-paste": false,
-      "pdf-toggle-dark-mode:PDF appearance: Dark (click for Light)": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "pdf-toggle-dark-mode:PDF appearance: Dark (click for Light)": false
     }
   },
-  "active": "cb969f3ecaee3cca",
+  "active": "bab202c682691297",
   "lastOpenFiles": [
+    "README.md",
     "ml_math_plan.md",
     "ML Deep Learning Math Study Plan.pdf"
   ]
