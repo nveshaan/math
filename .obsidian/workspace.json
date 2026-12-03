@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "c4a104a378670a38",
+        "id": "4416b4d25857ea80",
         "type": "tabs",
         "children": [
           {
-            "id": "685557afbcbb8aaa",
+            "id": "b3608753c0b466bf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "plan.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false,
                 "backlinks": false
               },
@@ -189,9 +189,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0b21251f063cbfdc",
+  "active": "b3608753c0b466bf",
   "lastOpenFiles": [
     "plan.md",
+    "Untitled.canvas",
+    "Untitled 1.base",
+    "Untitled 2.base",
+    "Untitled.base",
     "ML Deep Learning Math Study Plan.pdf"
   ]
 }
