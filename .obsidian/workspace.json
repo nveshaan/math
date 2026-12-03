@@ -100,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ml_math_plan.md",
+                "file": "plan.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ml_math_plan.md",
+                "file": "plan.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -143,26 +143,12 @@
             }
           },
           {
-            "id": "41a52f6541d4b411",
-            "type": "leaf",
-            "state": {
-              "type": "all-properties",
-              "state": {
-                "sortOrder": "frequency",
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-ghost",
-              "title": "all-properties"
-            }
-          },
-          {
             "id": "c12089e90b916e38",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "ml_math_plan.md",
+                "file": "plan.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -170,13 +156,23 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "0b21251f063cbfdc",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -189,12 +185,13 @@
       "canvas:Create new canvas": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "685557afbcbb8aaa",
+  "active": "0b21251f063cbfdc",
   "lastOpenFiles": [
-    "ML Deep Learning Math Study Plan.pdf",
-    "plan.md"
+    "plan.md",
+    "ML Deep Learning Math Study Plan.pdf"
   ]
 }
