@@ -1,4 +1,4 @@
-## Phase 0:
+## Phase 0: Diagnostic Gate
 
 - [ ] Compute an SVD by hand for a 2x2 matrix and explain it geometrically
 - [ ] Explain eigendecomposition vs SVD, and when each applies
@@ -22,12 +22,14 @@
 - Basic ODEs (for neural ODEs and diffusion later)
 
 **Resources**
+
 - Edelman & Johnson, _Matrix Calculus for ML_ (MIT 18.S096, free notes)
 - Karpathy, _micrograd_ video
 - Baydin et al., _Automatic Differentiation in ML: a Survey_
 - MIT 18.02 or Khan Academy Multivariable Calculus for gaps
 
 **Projects**
+
 - Build micrograd, then an MLP with manual backprop in NumPy
 - Gradient-check with finite differences
 - Hand-derive softmax + cross-entropy gradient and verify
@@ -48,12 +50,14 @@
 - Matrix functions: exp, square root
 
 **Resources**
+
 - Strang, MIT 18.065 _Matrix Methods in Data Analysis and ML_
 - Boyd & Vandenberghe, _VMLS_ (free)
 - fast.ai _Computational Linear Algebra_
 - Trefethen & Bau (later, selected chapters)
 
 **Projects**
+
 - PCA via SVD on MNIST; compare with eigendecomposition of covariance
 - Least squares via normal equations vs QR vs SVD; show the numerical differences
 - Image compression with truncated SVD
@@ -61,38 +65,7 @@
 
 ---
 
-## Phase 3: Fourier Analysis and Convolution
-
-- Complex exponentials, orthogonality, Fourier series
-- Fourier transform and its properties: shift, scaling, differentiation, Parseval
-- Convolution and the convolution theorem; convolution as the response of a linear time-invariant system
-- Convolution vs cross-correlation (what CNN layers actually compute)
-- DFT and FFT as a unitary change of basis; circulant matrices are diagonalized by the DFT (a direct link to the spectral theorem)
-- Sampling, aliasing, Nyquist
-- Windowing, STFT, wavelets (intro)
-- Spectral bias and Fourier features (why networks learn low frequencies first; NTK link)
-- Positional encodings: sinusoidal and RoPE as rotations in the complex plane
-- Linear systems: impulse response, transfer function, z-transform; long convolutions via FFT (bridge to S4/Mamba in 6d)
-- Graph Fourier transform (bridge to spectral GNNs in 7d)
-
-**Resources**
-- Osgood, _The Fourier Transform and Its Applications_ (Stanford EE261, free)
-- Brunton & Kutz, _Data-Driven Science and Engineering_ (Fourier chapter, free)
-- Smith, _Mathematics of the DFT_ (free)
-- 3Blue1Brown, "But what is the Fourier transform?" (for intuition first)
-
-**Projects**
-- Write an FFT from scratch and check it against `numpy.fft`
-- Convolution by direct sum vs FFT: verify equality, time both
-- Plot a trained CNN filter's frequency response
-- Random Fourier features approximating an RBF kernel
-- Implement sinusoidal and RoPE encodings and visualize them as rotations
-
-**Reading:** Tancik et al., "Fourier Features Let Networks Learn High Frequency Functions"; Rahaman et al., "On the Spectral Bias of Neural Networks"
-
----
-
-## Phase 4: Probability and Statistics
+## Phase 3: Probability and Statistics
 
 ### Multivariate Probability
 
@@ -124,6 +97,7 @@
 - Jensen's inequality, the ELBO, f-divergences (intro)
 
 **Resources**
+
 - Murphy, _Probabilistic ML: An Introduction_ (free PDF)
 - Wasserman, _All of Statistics_
 - Blitzstein & Hwang, _Introduction to Probability_ (for rigor gaps)
@@ -131,6 +105,7 @@
 - Bishop, _Pattern Recognition and ML_ (Chapters 1-2, 9-11)
 
 **Projects**
+
 - MLE and MAP for Gaussian and logistic regression
 - GMM with EM from scratch
 - Metropolis-Hastings sampler
@@ -138,7 +113,7 @@
 
 ---
 
-## Phase 5: Optimization
+## Phase 4: Optimization
 
 - Convex sets/functions, first- and second-order conditions
 - Gradient descent: convergence for smooth, strongly convex functions
@@ -154,6 +129,7 @@
 - Gradient clipping, learning rate warmup and decay
 
 **Resources**
+
 - Boyd & Vandenberghe, _Convex Optimization_ + Stanford EE364A videos
 - Goh, "Why Momentum Really Works" (Distill)
 - Bottou, Curtis, Nocedal, _Optimization Methods for Large-Scale ML_
@@ -161,6 +137,7 @@
 - Ruder, "An overview of gradient descent optimization algorithms"
 
 **Projects**
+
 - GD, momentum, Adam on ill-conditioned quadratics and Rosenbrock
 - Linear SVM via QP and via SGD
 - Lasso via ISTA
@@ -168,14 +145,16 @@
 
 ---
 
-## Phase 6: Numerical Analysis
+## Phase 5: Numerical Analysis
 
 **Core**
+
 - Floating point, roundoff, overflow/underflow, catastrophic cancellation, stable softmax/log-sum-exp
 - ODE solvers: IVPs, Euler, Runge-Kutta, stability (ResNets, neural ODEs, diffusion)
 - Root finding: Newton-Raphson, fixed-point iteration
 
 **Optional**
+
 - Secant method
 - Iterative solvers: Jacobi, Gauss-Seidel, conjugate gradient
 - Power method, inverse iteration, QR algorithm for spectrum calculation
@@ -184,6 +163,41 @@
 **Resources:** Heath, _Scientific Computing_; Rackauckas SciML course; MIT 18.335 notes.
 
 **Project:** integrate a Neural ODE with your own RK4 solver.
+
+---
+
+## Phase 6: Fourier Analysis and Convolution
+
+**Refresher first (1-2 hours):** the spectral theorem and orthogonal/unitary matrices from Phase 2. The DFT is a change of basis, so these ideas come back immediately.
+
+- Complex exponentials, orthogonality, Fourier series
+- Fourier transform and its properties: shift, scaling, differentiation, Parseval
+- Convolution and the convolution theorem; convolution as the response of a linear time-invariant system
+- Convolution vs cross-correlation (what CNN layers actually compute)
+- DFT and FFT as a unitary change of basis; circulant matrices are diagonalized by the DFT (a direct link to the spectral theorem)
+- Sampling, aliasing, Nyquist
+- Windowing, STFT, wavelets (intro)
+- Spectral bias and Fourier features (why networks learn low frequencies first; NTK link)
+- Positional encodings: sinusoidal and RoPE as rotations in the complex plane
+- Linear systems: impulse response, transfer function, z-transform; long convolutions via FFT (bridge to S4/Mamba in 7d)
+- Graph Fourier transform (bridge to spectral GNNs in 8d)
+
+**Resources**
+
+- Osgood, _The Fourier Transform and Its Applications_ (Stanford EE261, free)
+- Brunton & Kutz, _Data-Driven Science and Engineering_ (Fourier chapter, free)
+- Smith, _Mathematics of the DFT_ (free)
+- 3Blue1Brown, "But what is the Fourier transform?" (for intuition first)
+
+**Projects**
+
+- Write an FFT from scratch and check it against `numpy.fft`
+- Convolution by direct sum vs FFT: verify equality, time both, and compare roundoff error (uses Phase 5)
+- Plot a trained CNN filter's frequency response
+- Random Fourier features approximating an RBF kernel
+- Implement sinusoidal and RoPE encodings and visualize them as rotations
+
+**Reading:** Tancik et al., "Fourier Features Let Networks Learn High Frequency Functions"; Rahaman et al., "On the Spectral Bias of Neural Networks"
 
 ---
 
@@ -209,20 +223,20 @@
 - VAEs, GANs, normalizing flows
 - Diffusion: SDEs, score matching, flow matching
 - Optimal transport basics (Wasserstein)
-- _Prerequisite note:_ if diffusion is your direction, do the stochastic calculus items in Phase 7a before the diffusion material here.
+- _Prerequisite note:_ if diffusion is your direction, do the stochastic calculus items in Phase 8a before the diffusion material here.
 - _Resources:_ Lilian Weng's blog; Yang Song's score-based modeling tutorial
 
 ### 7d. Sequence models and transformers
 
 - Attention as kernel smoothing, positional encodings (RoPE)
-- State-space models (S4, Mamba) from linear systems (uses Phase 2b)
+- State-space models (S4, Mamba) from linear systems (uses Phase 6)
 - _Resources:_ Vaswani et al.; Gu et al. (S4); Karpathy's nanoGPT
 
 ### 7e. Reinforcement learning (introductory)
 
 - MDPs, Bellman equations, dynamic programming, policy gradients
 - _Resources:_ Sutton & Barto (free)
-- For depth, continue with Phase 7c.
+- For depth, continue with Phase 8c.
 
 ---
 
@@ -235,7 +249,7 @@
 - SDEs: OU process, Fokker-Planck equation, reverse-time SDE (Anderson)
 - Girsanov and change of measure
 - Score matching, denoising score matching, Tweedie's formula
-- Langevin dynamics (bridges to 7e)
+- Langevin dynamics (bridges to 8e)
 - Optimal transport: Kantorovich, Wasserstein, Sinkhorn, Benamou-Brenier
 - Continuous normalizing flows, flow matching, Schrodinger bridges
 - _Resources:_ Oksendal, _Stochastic Differential Equations_; Sarkka & Solin, _Applied SDEs_ (free); Morters & Peres, _Brownian Motion_ (free); Peyre & Cuturi, _Computational Optimal Transport_ (free); Yang Song's blog
