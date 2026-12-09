@@ -29,7 +29,7 @@
               "type": "markdown",
               "state": {
                 "file": "Matrix.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false,
                 "backlinks": false
               },
@@ -38,22 +38,52 @@
             }
           },
           {
-            "id": "b480c058181c2ab7",
+            "id": "48a93b74b984517a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Gaussian Elimination.md",
+                "file": "Quadratic Form.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Quadratic Form"
+            }
+          },
+          {
+            "id": "7fcd1d911ae2d5c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Symmetric Matrix.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Gaussian Elimination"
+              "title": "Symmetric Matrix"
+            }
+          },
+          {
+            "id": "b0a6ef582cafa648",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Positive Definite Matrix.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Positive Definite Matrix"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -115,7 +145,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "b901e32563dd70b5",
@@ -220,11 +251,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b480c058181c2ab7",
+  "active": "7fcd1d911ae2d5c6",
   "lastOpenFiles": [
-    "Gaussian Elimination.md",
-    "Vector Spaces.md",
     "Matrix.md",
+    "Quadratic Form.md",
+    "Symmetric Matrix.md",
+    "Positive Definite Matrix.md",
+    "Eigenvalues & Eigenvectors.md",
+    "Vector Spaces.md",
+    "Gaussian Elimination.md",
+    "Symmetric Matric.md",
+    "Real Symmetric Matric.md",
     "plan.md",
     "thesis_proposal_spot_rewiring.pdf",
     "s11263-008-0195-8.pdf",

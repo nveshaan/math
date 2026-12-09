@@ -6,14 +6,14 @@ $Col(A)$ is the span of all column vectors in $A$
 
 **For any arbitrary matrix $A$ and $B$,**
 1. $Col(AB) \subseteq Col(A)$ and $Col(AB) = Col(A)$ if $B$ is invertible
-2. $Col(A^TA)=Col(A^T)$, $A^TA$ is a real symmetric matrix
+2. $Col(A^TA)=Col(A^T)$, $A^TA$ is a [[Symmetric Matrix|real symmetric matrix]]
 *Proof:*
 ## Null Space
 $Null(A)$ is the space of vectors that map to a zero output in $Ax=0$
 
 **For any arbitrary matrix $A$ and $B$,**
 1. $Null(B) \subseteq Null(AB)$ and $Null(B) = Null(AB)$ if $A$ is invertible
-2. $Null(A^TA)=Null(A)$, $A^TA$ is a real symmetric matrix
+2. $Null(A^TA)=Null(A)$, $A^TA$ is a [[Symmetric Matrix|real symmetric matrix]]
 *Proof:*
 
 > If columns of $A$ are linearly independent, then $Null(A)=\{0\}$, the null space is a subspace of dimension 1 or more otherwise.
@@ -24,15 +24,15 @@ $Null(A)$ is the space of vectors that map to a zero output in $Ax=0$
 > Elementary row operations change the column space but not the null space (linear dependency between the columns is preserved).
 ## Row Space
 $Row(A)=Col(A^T)$ is the span of all row vectors in $A$
-## Left null Space
-$Leftnull(A) = Null(A^T)$ is the space of vectors that map to a zero output in $A^Ty = 0$
 
 > Elementary row operations do not alter the span of rows.
 > The columns of an echelon form and the original columns obey the same relations, but they have different column spaces.
+## Left null Space
+$Leftnull(A) = Null(A^T)$ is the space of vectors that map to a zero output in $A^Ty = 0$
 
 > All vectors in basis of the **null space** are orthogonal to all vectors in the basis of **row space**.
 > $Row(A) \perp Null(A)$
-> $Col(A) \perp Null(A^T)$
+> $Col(A) \perp Leftnull(A)$
 # Rank-Nullity Theorem
 
 **Rank + Nullity = Total no. of columns**
