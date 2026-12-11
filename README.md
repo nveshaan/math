@@ -1,2 +1,3 @@
-# math
-math notes
+# Mathematics for ML and DL
+
+

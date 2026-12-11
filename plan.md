@@ -18,8 +18,11 @@
 - Matrix calculus: gradients of `a^Tx`, `x^T A x`, `||Ax - b||^2`, `log det X`, `tr(AXB)`, trace identities
 - Computational graphs, forward vs reverse mode, vector-Jacobian products
 - Backpropagation derived for MLPs, then for softmax + cross-entropy
+- Vanishing/exploding gradients as products of Jacobians (spectral radius, singular values, Lyapunov exponents)
+- Implicit function theorem and implicit differentiation (deep equilibrium models, bilevel optimization, MAML, influence functions)
 - Lagrange multipliers, equality and inequality constraints
 - Basic ODEs (for neural ODEs and diffusion later)
+- Optional: calculus of variations and functional derivatives (optimal posteriors in VI, gradient flows over distributions)
 
 **Resources**
 
@@ -39,15 +42,18 @@
 ## Phase 2: Linear Algebra
 
 - Norms: L1, L2, Frobenius, spectral, nuclear; induced norms
+- Optional: Lipschitz continuity and sensitivity (layer Lipschitz bounds via spectral norm, spectral normalization)
 - Inner product spaces, Gram-Schmidt, QR decomposition
 - Positive (semi)definite matrices, Cholesky, Schur complement
 - Spectral theorem and Rayleigh quotient
+- Non-symmetric eigenproblems: spectral radius, Gershgorin circles, Perron-Frobenius (stochastic matrices); non-normal matrices and transient growth
+- Representation analysis: SVD/PCA of activations, effective rank, CCA/CKA, Procrustes, subspace angles
 - Pseudoinverse, least squares, ridge regression via SVD
 - Low-rank approximation (Eckart-Young)
 - Condition number and perturbation (links to Phase 5)
 - Tensors, einsum, Kronecker products
 - Block matrices, matrix inversion lemma (Woodbury)
-- Matrix functions: exp, square root
+- Matrix functions: exp, log, square root
 
 **Resources**
 
@@ -78,10 +84,11 @@
 
 ### Estimation and inference
 
-- Maximum likelihood (MLE), MAP, Fisher information
+- Maximum likelihood (MLE), MAP, Fisher information, Cramér-Rao bound
 - Bayesian inference, conjugate priors (Beta-Binomial, Gaussian)
 - Bias-variance decomposition
 - Regularization as a prior (L2 = Gaussian, L1 = Laplace)
+- Statistics for experiments: confidence intervals, bootstrap, paired tests across seeds, multiple comparisons, calibration
 - Expectation-Maximization (EM), Gaussian mixture models
 
 ### Sampling
@@ -89,12 +96,14 @@
 - Monte Carlo, importance sampling, rejection sampling
 - MCMC: Metropolis-Hastings, Gibbs; intro to Hamiltonian MC
 - Reparameterization trick (preview of VAEs)
+- Gradient estimators for stochastic and discrete nodes: score-function (REINFORCE), Gumbel-softmax, straight-through, control variates
 
 ### Information theory
 
 - Entropy, cross-entropy, KL divergence, mutual information
 - Why cross-entropy loss = MLE
 - Jensen's inequality, the ELBO, f-divergences (intro)
+- Optional: mutual-information bounds (InfoNCE, variational bounds)
 
 **Resources**
 
@@ -125,6 +134,8 @@
 - Duality, KKT conditions, SVM as a QP
 - L1 regularization, proximal gradient (ISTA)
 - Non-convex landscapes: saddle points, sharpness, flat minima
+- Curvature tools: Hessian-vector products, Lanczos, Hutchinson trace estimator, Fisher vs Gauss-Newton
+- Optional, about 1 week: Riemannian optimization primer (tangent spaces, Riemannian metrics, exp/log maps, Riemannian gradient descent with retractions); full treatment in 8d
 - Preconditioning and modern optimizers: natural gradient, K-FAC, Shampoo, Muon
 - Gradient clipping, learning rate warmup and decay
 
@@ -135,6 +146,7 @@
 - Bottou, Curtis, Nocedal, _Optimization Methods for Large-Scale ML_
 - Bubeck, _Convex Optimization: Algorithms and Complexity_
 - Ruder, "An overview of gradient descent optimization algorithms"
+- Boumal, _An Introduction to Optimization on Smooth Manifolds_ (free; first chapters, for the Riemannian primer)
 
 **Projects**
 
@@ -152,6 +164,7 @@
 - Floating point, roundoff, overflow/underflow, catastrophic cancellation, stable softmax/log-sum-exp
 - ODE solvers: IVPs, Euler, Runge-Kutta, stability (ResNets, neural ODEs, diffusion)
 - Root finding: Newton-Raphson, fixed-point iteration
+- Stability of iterations and linear dynamical systems: fixed points, eigenvalues vs the unit disk, Lyapunov functions
 
 **Optional**
 
@@ -159,6 +172,7 @@
 - Iterative solvers: Jacobi, Gauss-Seidel, conjugate gradient
 - Power method, inverse iteration, QR algorithm for spectrum calculation
 - Interpolation, splines, quadrature
+- Quantization error and low-precision formats (bf16, fp8)
 
 **Resources:** Heath, _Scientific Computing_; Rackauckas SciML course; MIT 18.335 notes.
 
@@ -208,14 +222,17 @@
 - ERM, PAC learning, VC dimension, Rademacher complexity
 - Bias-variance, double descent
 - Kernels, RKHS, SVMs, Gaussian processes
+- Optional: PAC-Bayes, compression bounds, information-theoretic generalization bounds
 - _Resources:_ Shalev-Shwartz & Ben-David, _Understanding ML_; Hastie et al., _ESL_
 
 ### 7b. Deep learning theory
 
 - Universal approximation, depth vs width, Barron's theorem
 - Initialization and signal propagation (Xavier, He), normalization
+- Jacobian spectra and dynamical isometry at initialization
 - Neural tangent kernel, infinite-width limits, muP
 - Scaling laws
+- Optional: scaling analysis (power-law fitting, dimensional analysis, Laplace-method asymptotics)
 - _Resources:_ Goodfellow, _Deep Learning_; Prince, _Understanding Deep Learning_ (free); Roberts & Yaida, _Principles of Deep Learning Theory_
 
 ### 7c. Generative models
@@ -252,6 +269,7 @@
 - Langevin dynamics (bridges to 8e)
 - Optimal transport: Kantorovich, Wasserstein, Sinkhorn, Benamou-Brenier
 - Continuous normalizing flows, flow matching, Schrodinger bridges
+- Optional: calculus of variations and gradient flows over distributions (Wasserstein gradient flows)
 - _Resources:_ Oksendal, _Stochastic Differential Equations_; Sarkka & Solin, _Applied SDEs_ (free); Morters & Peres, _Brownian Motion_ (free); Peyre & Cuturi, _Computational Optimal Transport_ (free); Yang Song's blog
 - _Papers:_ DDPM; Song et al. (score SDE); Lipman et al. (flow matching); Karras et al. (EDM)
 - _Project:_ DDPM, then re-derive it as an SDE; flow matching on 2D data with a plotted vector field
@@ -266,6 +284,9 @@
 - NTK, mean-field and feature-learning limits, muP
 - Implicit bias, benign overfitting, double descent
 - Statistical-physics methods (optional)
+- Compressed sensing and sparse coding (sparse autoencoders): restricted isometry, L1 recovery, dictionary learning
+- Optional: Lipschitz bounds and robustness (spectral norm control, Wasserstein-GAN constraints)
+- Optional: piecewise-linear geometry of ReLU networks (counting linear regions)
 - _Resources:_ Vershynin, _High-Dimensional Probability_ (free); Wainwright, _High-Dimensional Statistics_; Bach, _Learning Theory from First Principles_ (free); Roberts, Yaida & Hanin
 - _Papers:_ Zhang et al. (rethinking generalization); Jacot et al. (NTK); Belkin et al. (double descent); Bartlett et al. (benign overfitting)
 - _Project:_ Rademacher bound for a norm-bounded class; reproduce double descent in random-features regression and match the theory
@@ -291,11 +312,14 @@
 - Group theory, representation theory, Schur's lemma
 - Equivariance: G-CNNs, steerable networks
 - Lie groups and algebras (SO(3), SE(3)), spherical harmonics
-- Differential geometry: manifolds, Riemannian metrics, geodesics, curvature
-- Information geometry: Fisher metric and natural gradient
-- _Resources:_ Bronstein et al., _Geometric Deep Learning_ (free); Hamilton, _Graph Representation Learning_ (free); Hall, _Lie Groups, Lie Algebras, and Representations_; Serre, _Linear Representations of Finite Groups_; Absil et al., _Optimization Algorithms on Matrix Manifolds_
+- Smooth manifolds: charts, atlases, tangent spaces, Riemannian metrics
+- Geodesics, exp/log maps, injectivity radius, normal coordinates, curvature
+- Riemannian gradient and optimization on manifolds (retractions, Riemannian gradient descent); Karcher/Frechet means
+- Homogeneous spaces and matrix manifolds: Grassmann, Stiefel, SPD matrices (affine-invariant and log-Euclidean metrics)
+- Information geometry: Fisher metric on statistical manifolds, natural gradient, dual connections, exponential families as flat structures, KL divergence as a Bregman divergence
+- _Resources:_ Bronstein et al., _Geometric Deep Learning_ (free); Hamilton, _Graph Representation Learning_ (free); Hall, _Lie Groups, Lie Algebras, and Representations_; Serre, _Linear Representations of Finite Groups_; Absil et al., _Optimization Algorithms on Matrix Manifolds_; Boumal, _An Introduction to Optimization on Smooth Manifolds_ (free); Lee, _Introduction to Riemannian Manifolds_; do Carmo, _Riemannian Geometry_; Amari, _Information Geometry and Its Applications_; Nielsen, "An Elementary Introduction to Information Geometry" (free, arXiv); Martens, "New Insights and Perspectives on the Natural Gradient Method"
 - _Papers:_ Kipf & Welling; Gilmer et al.; Xu et al. (GIN); Cohen & Welling; Fuchs et al. (SE(3)-Transformers)
-- _Project:_ GCN with filters tied to the Laplacian spectrum; a rotation-equivariant network with equivariance verified numerically
+- _Project:_ GCN with filters tied to the Laplacian spectrum; a rotation-equivariant network with equivariance verified numerically; Riemannian gradient descent on the sphere and on SO(3) or a Grassmannian (Pymanopt or Geomstats), compared with a constrained Euclidean approach
 
 ### 8e. Bayesian / probabilistic ML
 
@@ -320,6 +344,7 @@
 - Online learning: regret, FTRL, online-to-batch
 - Continuous-time views: gradient flow, SDE models of SGD, edge of stability
 - Game theory and minimax: extragradient, GAN training dynamics
+- Optional: heavy-tailed gradient noise and extreme-value statistics
 - _Resources:_ Nesterov; Bubeck (free); Beck, _First-Order Methods in Optimization_; Hazan, _Online Convex Optimization_ (free); Cesa-Bianchi & Lugosi
 - _Papers:_ Reddi et al. (Adam convergence); Jin et al. (saddle escape); Cohen et al. (edge of stability); Daskalakis et al. (optimism in GANs)
 - _Project:_ prove O(1/k^2) for Nesterov, then run controlled Adam vs SGD vs Shampoo-style experiments and compare with the theory
