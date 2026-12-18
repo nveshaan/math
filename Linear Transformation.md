@@ -6,6 +6,9 @@ $T$ is linear iff $T(\mathbf{u}+\mathbf{v})=T(\mathbf{u})+T(\mathbf{v})$ and $T(
 - $T$ is linear iff each entry of the output is a linear function of the entries of the input, with no constant terms
 - If $T: \mathbb{R}^n \rightarrow \mathbf{R}^m$ is a linear transformation, then the zero vector must be a solution to the equation $T(x) = 0$.
 
+> $T$ is one-to-one iff $A$ has pivot in every column.
+> $T$ is onto iff $A$ has pivot in every row.
+
 ## Linear Transformation w.r.t a [[Change of Basis|basis]]
 $$
 [v]_{B_2} = [T(x)]_{B_2} = M[x]_{B_1}
