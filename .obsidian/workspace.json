@@ -4,86 +4,25 @@
     "type": "split",
     "children": [
       {
-        "id": "4416b4d25857ea80",
+        "id": "d70400f365cca0bc",
         "type": "tabs",
         "children": [
           {
-            "id": "b3608753c0b466bf",
+            "id": "bf0222e3870d73f4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Vector Spaces.md",
+                "file": "Linear Transformation.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Vector Spaces"
-            }
-          },
-          {
-            "id": "c9d636a8dd9e0e0e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Matrix.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Matrix"
-            }
-          },
-          {
-            "id": "48a93b74b984517a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Quadratic Form.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Quadratic Form"
-            }
-          },
-          {
-            "id": "7fcd1d911ae2d5c6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Symmetric Matrix.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Symmetric Matrix"
-            }
-          },
-          {
-            "id": "b0a6ef582cafa648",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Positive Definite Matrix.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Positive Definite Matrix"
+              "title": "Linear Transformation"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -234,14 +173,15 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "pdf-toggle-dark-mode:PDF appearance: Dark (click for Light)": false,
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
-      "pdf-toggle-dark-mode:PDF appearance: Dark (click for Light)": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -251,28 +191,35 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7fcd1d911ae2d5c6",
+  "active": "bf0222e3870d73f4",
   "lastOpenFiles": [
-    "Matrix.md",
-    "Quadratic Form.md",
-    "Symmetric Matrix.md",
-    "Positive Definite Matrix.md",
-    "Eigenvalues & Eigenvectors.md",
-    "Vector Spaces.md",
-    "Gaussian Elimination.md",
-    "Symmetric Matric.md",
-    "Real Symmetric Matric.md",
     "plan.md",
-    "thesis_proposal_spot_rewiring.pdf",
-    "s11263-008-0195-8.pdf",
-    "thesis_proposal_dna_llm.pdf",
-    "thesis_proposal_ctcf_gnn_ssl.pdf",
+    "Linear Transformation.md",
+    "Change of Basis.md",
+    "file:/Users/nveshaan/Desktop/Gate DA 2025 Summary.pdf",
+    "file:/Users/nveshaan/Desktop/PDSA_Notes.pdf",
+    "README.md",
+    "Vector Spaces.md",
+    "Symmetric Matrix.md",
+    "Quadratic Form.md",
+    "Positive Definite Matrix.md",
+    "Matrix.md",
+    "Gaussian Elimination.md",
+    "Eigenvalues & Eigenvectors.md",
     "thesis_proposal_ctcf_variant.pdf",
+    "thesis_proposal_ctcf_gnn_ssl.pdf",
+    "thesis_proposal_dna_llm.pdf",
     "thesis_proposal_penn.pdf",
-    "thesis_proposal_ssl_gnn.pdf",
     "thesis_proposal_hypermsde.pdf",
-    "Untitled.canvas",
-    "Untitled 1.base",
-    "Untitled 2.base"
+    "thesis_proposal_spot_rewiring.pdf",
+    "thesis_proposal_ssl_gnn.pdf",
+    "architectures/core/neural_network.md",
+    "architectures/inductive bias/gru.ipynb",
+    "architectures/attention/attention mechanisms/image.png",
+    "architectures/attention/attention mechanisms/image-3.png",
+    "architectures/attention/attention mechanisms/image-2.png",
+    "architectures/attention/attention mechanisms/image-1.png",
+    "architectures/attention/attention mechanisms/README.md",
+    "Untitled.canvas"
   ]
 }
