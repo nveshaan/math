@@ -10,7 +10,9 @@
     "highTextContrast": false
   },
   "knownTags": {
-    "linear-algebra": 1
+    "linear-algebra": 1,
+    "probability": 2,
+    "statistics": 3
   },
   "tagColors": {},
   "_version": 4
