@@ -1,20 +1,6 @@
-## Projection onto a vector
+#linear-algebra 
 
-Let $\mathbf{p}=x\mathbf{u}$ be the projection of $\mathbf{v}$ onto $\mathbf{u}$, and $\mathbf{t}=\mathbf{v}-\mathbf{p}$. We know that $\mathbf{u}\perp\mathbf{t}$. Then,
-$$
-\mathbf{u}\cdot\mathbf{t}=0 \\
-\mathbf{u}\cdot(\mathbf{v}-\mathbf{p}) = 0 \\
-\mathbf{u}^T(\mathbf{v}-\mathbf{p}) = 0 \\
-\mathbf{u}^T\mathbf{v} - \mathbf{u}^T\mathbf{p} = 0 \\
-\mathbf{u}^T\mathbf{v} - \mathbf{u}^Tx\mathbf{u} = 0 \\
-\\
-x = \frac{\mathbf{u}^T\mathbf{v}}{\mathbf{u}^T\mathbf{u}}
-$$
-Therefore,
-$$
-\mathbf{p} = \frac{\mathbf{u}^T\mathbf{v}}{\mathbf{u}^T\mathbf{u}}\ \mathbf{u}
-$$
-Here, $x$ is the **projection matrix** $P$ and $\text{proj}_\mathbf{u}\mathbf{v}=P\mathbf{u}$.
+## Projection onto a vector
 
 ```tikz
 \usepackage{amsmath}
@@ -58,11 +44,28 @@ Here, $x$ is the **projection matrix** $P$ and $\text{proj}_\mathbf{u}\mathbf{v}
 \end{document}
 ```
 
+Let $\mathbf{p}=x\mathbf{u}$ be the projection of $\mathbf{v}$ onto $\mathbf{u}$, and $\mathbf{t}=\mathbf{v}-\mathbf{p}$. We know that $\mathbf{u}\perp\mathbf{t}$. Then,
+$$
+\mathbf{u}\cdot\mathbf{t}=0 \\
+\mathbf{u}\cdot(\mathbf{v}-\mathbf{p}) = 0 \\
+\mathbf{u}^T(\mathbf{v}-\mathbf{p}) = 0 \\
+\mathbf{u}^T\mathbf{v} - \mathbf{u}^T\mathbf{p} = 0 \\
+\mathbf{u}^T\mathbf{v} - \mathbf{u}^Tx\mathbf{u} = 0 \\
+\\
+x = \frac{\mathbf{u}^T\mathbf{v}}{\mathbf{u}^T\mathbf{u}}
+$$
+Therefore,
+$$
+\mathbf{p} = \frac{\mathbf{u}^T\mathbf{v}}{\mathbf{u}^T\mathbf{u}}\ \mathbf{u} \\ \\
+\mathbf{p} = \mathbf{u}\ \frac{\mathbf{u}^T\mathbf{v}}{\mathbf{u}^T\mathbf{u}} \\ \\
+\mathbf{p} = \frac{\mathbf{u}\mathbf{u}^T}{\mathbf{u}^T\mathbf{u}}\ \mathbf{v} \\ \\
+\text{proj}_\mathbf{u}\mathbf{v} = P\mathbf{v}
+$$
+where $P = \frac{\mathbf{u}\mathbf{u}^T}{\mathbf{u}^T\mathbf{u}}$ is the projection matrix onto $\mathbf{u}$.
+
 > Any vector $\mathbf{x}$ can be written as a sum of two orthogonal vectors. $\mathbf{x}=\mathbf{p}+\mathbf{z}$, ($\mathbf{p}\parallel\mathbf{u}$ and $\mathbf{z}\perp\mathbf{u}$).
 
 ## Projection onto a subspace
-
-
 
 ```tikz
 \usepackage{amsmath}
@@ -100,3 +103,66 @@ Here, $x$ is the **projection matrix** $P$ and $\text{proj}_\mathbf{u}\mathbf{v}
 \end{tikzpicture}
 \end{document}
 ```
+
+Let $W$ be a subspace with basis $\{\mathbf{b}_1,\mathbf{b}_2,\ldots,\mathbf{b}_k\}$, and $B =\begin{bmatrix}\mathbf{b}_1 & \mathbf{b}_2 & \cdots & \mathbf{b}_k\end{bmatrix}$.
+
+To project $\mathbf{v}$ onto $W$, let $\mathbf{p}=B\mathbf{c}$ and the residual $\mathbf{v}-\mathbf{p}$ is orthogonal to every basis vector. Then,
+$$
+B^T(\mathbf{v}-B\mathbf{c}) = \mathbf{0} \\
+B^TB\mathbf{c} = B^T\mathbf{v} \\
+\mathbf{c} = (B^TB)^{-1}B^T\mathbf{v}
+$$
+Since the basis vectors are linearly independent, $B^TB$ is invertible. Therefore,
+$$
+\mathbf{p} = B\mathbf{c} = B(B^TB)^{-1}B^T\mathbf{v} \\ \\
+\text{proj}_W\mathbf{v} = P\mathbf{v}
+$$
+where $P=B(B^TB)^{-1}B^T$ is the projection matrix onto $W$.
+
+We can simplify the formula by turning the basis into an orthonormal basis $Q$ using the [[Gram-Schmidt Orthogonalization|Gram-Schmidt]] process. 
+
+Then $Q^TQ=I$, so the projection formula becomes
+$$
+\mathbf{p} = Q(Q^TQ)^{-1}Q^T\mathbf{v} = QQ^T\mathbf{v} \\ \\
+\text{proj}_W\mathbf{v} = QQ^T\mathbf{v}
+$$
+Equivalently, the projection is the sum of the projections onto each orthonormal basis vector:
+$$
+\text{proj}_W\mathbf{v} =
+\sum_{i=1}^{k}(\mathbf{q}_i^T\mathbf{v})\mathbf{q}_i
+$$
+For an orthonormal basis, the projection matrix is $P=QQ^T$.
+
+### Orthogonal decomposition
+
+Let $\mathbf{b}$ be any vector, and let $P$ be the projection matrix onto $W$. Its projection and error are
+$$
+\mathbf{b}_{\parallel}=P\mathbf{b}, \qquad
+\mathbf{b}_{\perp}=(I-P)\mathbf{b}
+$$
+Therefore,
+$$
+\mathbf{b}=\mathbf{b}_{\parallel}+\mathbf{b}_{\perp}
+=P\mathbf{b}+(I-P)\mathbf{b}
+$$
+The projected vector is in $W$, while the error is orthogonal to $W$. If $W$ is the column space of a matrix $A$, then
+$$
+\mathbf{b}_{\perp}\in W^\perp=\operatorname{null}(A^T)
+$$
+Thus $I-P$ is the projection matrix onto the error space $W^\perp$. The projections onto these two complementary [[Vector Spaces#Subspace|subspaces]] add to the identity:
+$$
+P_W+P_{W^\perp}=I
+$$
+The orthogonal decomposition is unique, so the projection matrix is unique for a given subspace.
+
+# Projection Matrix
+
+For a projection matrix $P$ onto $W$, the key properties are:
+
+- **[[Idempotent Matrix|Idempotence]]:** $P^2=P$. Projecting a vector already in $W$ does not change it.
+- **[[Symmetric Matrix|Symmetry]]:** $P^T=P$. Idempotence alone describes a projection that need not be orthogonal; symmetry makes the projection orthogonal. Conversely, any real matrix satisfying both $P^2=P$ and $P^T=P$ is the orthogonal projection matrix onto its column space.
+- **[[Eigenvalues & Eigenvectors|Eigenvalues]], [[Rank and Nullity|rank]], and trace:** The eigenvalues can only be $0$ or $1$: the eigenspace for $1$ is $W$, and the eigenspace for $0$ is $W^\perp$. Either eigenvalue may be absent when $W=\{\mathbf{0}\}$ or $W=\mathbb{R}^n$. Also, $\operatorname{rank}(P)=\operatorname{tr}(P)=\dim W$.
+- **Complementary projection:** $I-P$ projects onto $W^\perp$, and $(I-P)^2=I-P$, $(I-P)^T=I-P$, and $P(I-P)=0$.
+- **[[Positive Definite Matrix|Positive semidefinite]]:** $\mathbf{x}^TP\mathbf{x}=(P\mathbf{x})^T(P\mathbf{x})=\|P\mathbf{x}\|^2\ge 0$.
+- **[[Norm]] and fixed vectors:** The orthogonal decomposition gives $\|\mathbf{b}\|^2=\|P\mathbf{b}\|^2+\|(I-P)\mathbf{b}\|^2$, so $\|P\mathbf{b}\|\le\|\mathbf{b}\|$. Also, $P\mathbf{b}=\mathbf{b}$ exactly when $\mathbf{b}\in W$.
+- **Singularity:** If $W\ne\mathbb{R}^n$, then $P$ is singular; if $W=\mathbb{R}^n$, then $P=I$.
