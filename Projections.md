@@ -1,5 +1,6 @@
 #linear-algebra 
 
+The projection of $\mathbf{v}$ onto $W$, written $\text{proj}_W(\mathbf{b})$, is the vector in $W$ that is **closest** to $\mathbf{v}$.
 ## Projection onto a vector
 
 ```tikz
@@ -153,7 +154,7 @@ Thus $I-P$ is the projection matrix onto the error space $W^\perp$. The projecti
 $$
 P_W+P_{W^\perp}=I
 $$
-The orthogonal decomposition is unique, so the projection matrix is unique for a given subspace.
+The orthogonal decomposition is **unique**, so the projection matrix is **unique** for a given subspace.
 
 # Projection Matrix
 
