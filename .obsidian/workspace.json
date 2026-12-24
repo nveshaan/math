@@ -4,62 +4,40 @@
     "type": "split",
     "children": [
       {
-        "id": "d70400f365cca0bc",
+        "id": "f1dd57be04cd5874",
         "type": "tabs",
         "children": [
           {
-            "id": "b60f416175469b87",
+            "id": "0584e100d7187acd",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "file:/home/nveshaan/Desktop/GATE_DA_2027_Notes.pdf",
+                "page": 45,
+                "left": 5,
+                "top": 720,
+                "zoom": 1
+              },
+              "icon": "lucide-file-text",
+              "title": "GATE_DA_2027_Notes"
+            }
+          },
+          {
+            "id": "08816366755235a3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Joint, Marginal, Conditional Probability.md",
+                "file": "Projections.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Joint, Marginal, Conditional Probability"
-            }
-          },
-          {
-            "id": "f526cd1d782e264e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Covariance and Correlation.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Covariance and Correlation"
-            }
-          },
-          {
-            "id": "2b6fea84efce7b8f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Expectation and Variance.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Expectation and Variance"
-            }
-          },
-          {
-            "id": "3e5dedc336b458aa",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "Projections"
             }
           }
         ],
@@ -125,7 +103,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "b901e32563dd70b5",
@@ -141,7 +120,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "plan.md",
+                "file": "file:/home/nveshaan/Desktop/GATE_DA_2027_Notes.pdf",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -160,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "plan.md",
+                "file": "file:/home/nveshaan/Desktop/GATE_DA_2027_Notes.pdf",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -189,7 +168,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "plan.md",
+                "file": "file:/home/nveshaan/Desktop/GATE_DA_2027_Notes.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -230,41 +209,40 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f526cd1d782e264e",
+  "active": "08816366755235a3",
   "lastOpenFiles": [
-    "Joint, Marginal, Conditional Probability.md",
-    "Expectation and Variance.md",
+    "file:/home/nveshaan/Desktop/GATE_DA_2027_Notes.pdf",
+    "Projections.md",
+    "Matrix.md",
+    "Rank and Nullity.md",
+    "Change of Basis.md",
     "Covariance and Correlation.md",
+    "Eigenvalues & Eigenvectors.md",
+    "Expectation and Variance.md",
+    "Gaussian Elimination.md",
+    "Inner Product.md",
+    "Joint, Marginal, Conditional Probability.md",
+    "Linear Transformation.md",
+    "Norm.md",
+    "Positive Definite Matrix.md",
+    "Quadratic Form.md",
+    "Symmetric Matrix.md",
+    "Vector Spaces.md",
     "Sample Space, Events, Axioms.md",
     "Permutations and Combinations.md",
-    "Linear Transformation.md",
-    "Untitled.md",
-    "README.md",
     "plan.md",
-    "Change of Basis.md",
-    "file:/Users/nveshaan/Desktop/Gate DA 2025 Summary.pdf",
-    "file:/Users/nveshaan/Desktop/PDSA_Notes.pdf",
-    "Vector Spaces.md",
-    "Symmetric Matrix.md",
-    "Quadratic Form.md",
-    "Positive Definite Matrix.md",
-    "Matrix.md",
-    "Gaussian Elimination.md",
-    "Eigenvalues & Eigenvectors.md",
-    "thesis_proposal_ctcf_variant.pdf",
+    "README.md",
+    "s11263-008-0195-8.pdf",
     "thesis_proposal_ctcf_gnn_ssl.pdf",
+    "thesis_proposal_ctcf_variant.pdf",
+    "PDSA_Notes.pdf",
     "thesis_proposal_dna_llm.pdf",
-    "thesis_proposal_penn.pdf",
-    "thesis_proposal_hypermsde.pdf",
     "thesis_proposal_spot_rewiring.pdf",
+    "thesis_proposal_penn.pdf",
+    "Symmetric Matric.md",
+    "Real Symmetric Matric.md",
     "thesis_proposal_ssl_gnn.pdf",
-    "architectures/core/neural_network.md",
-    "architectures/inductive bias/gru.ipynb",
-    "architectures/attention/attention mechanisms/image.png",
-    "architectures/attention/attention mechanisms/image-3.png",
-    "architectures/attention/attention mechanisms/image-2.png",
-    "architectures/attention/attention mechanisms/image-1.png",
-    "architectures/attention/attention mechanisms/README.md",
+    "thesis_proposal_hypermsde.pdf",
     "Untitled.canvas"
   ]
 }
