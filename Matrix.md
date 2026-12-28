@@ -143,4 +143,5 @@ Every $\mathbf{x} = \mathbf{x}_r + \mathbf{x}_n$ with $\mathbf{x}_r \in$ row spa
 7. [[Involuntary Matrix]]
 8. [[Diagonal Matrix]]
 9. [[Hermitian Matrix]]
-10. [[Eigenvalues & Eigenvectors#Similar Matrices|Similar Matrices]]
+10. [[Partition Matrix]]
+11. [[Eigenvalues & Eigenvectors#Similar Matrices|Similar Matrices]]
