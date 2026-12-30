@@ -1,8 +1,8 @@
 {
   "userName": "Eshaan",
   "permissionMode": "auto-review",
-  "model": "haiku",
-  "effortLevel": "low",
+  "model": "openai-codex/gpt-6-luna",
+  "effortLevel": "high",
   "serviceTier": "default",
   "enableAutoTitleGeneration": true,
   "titleGenerationLocale": "",
@@ -26,7 +26,7 @@
     "antigravity": {
       "cliPathsByHost": {},
       "enabled": true,
-      "environmentHash": "",
+      "environmentHash": "runtime-input:v1:b717bc7a5173e0206dad442c45f7e1e3669583e7d4f132c69c2fb8bef717b728",
       "environmentVariables": "",
       "installationMethodsByHost": {},
       "modelAliases": {},
@@ -244,15 +244,20 @@
   "lastSelectedChatModel": null,
   "inlineEditModel": null,
   "savedProviderModel": {
-    "claude": "haiku"
+    "claude": "haiku",
+    "antigravity": "antigravity/gemini-helium",
+    "codex": "openai-codex/gpt-6-luna"
   },
   "savedProviderEffort": {
-    "claude": "high"
+    "claude": "high",
+    "antigravity": "high",
+    "codex": "high"
   },
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {
     "claude": "auto",
-    "codex": "auto-review"
+    "codex": "auto-review",
+    "antigravity": "normal"
   },
   "autoScrollMode": "prompt",
   "enableFlavorTexts": true,

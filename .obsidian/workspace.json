@@ -14,10 +14,10 @@
               "type": "pdf",
               "state": {
                 "file": "file:/home/nveshaan/Desktop/GATE_DA_2027_Notes.pdf",
-                "page": 5,
-                "left": -20,
-                "top": 666,
-                "zoom": 0.7383129842291645
+                "page": 10,
+                "left": -16,
+                "top": 607,
+                "zoom": 0.9273009494755375
               },
               "icon": "lucide-file-text",
               "title": "GATE_DA_2027_Notes"
@@ -26,11 +26,11 @@
         ]
       },
       {
-        "id": "8fa18d511d589ee2",
+        "id": "4b48406a524a11fe",
         "type": "tabs",
         "children": [
           {
-            "id": "17d92ca6025231a6",
+            "id": "cdb434ed271af702",
             "type": "leaf",
             "state": {
               "type": "claudian-view",
@@ -40,7 +40,7 @@
                   "openTabs": [
                     {
                       "tabId": "tab-1798606995285-j508e8g",
-                      "conversationId": "conv-1798607055949-w10af05cl"
+                      "conversationId": "conv-1798615082585-01r8r3hoy"
                     }
                   ],
                   "activeTabId": "tab-1798606995285-j508e8g",
@@ -115,7 +115,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "b901e32563dd70b5",
@@ -218,12 +219,13 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
-      "codex-panel:Open panel": false,
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "17d92ca6025231a6",
+  "active": "cdb434ed271af702",
   "lastOpenFiles": [
+    "Singular Value Decomposition.md",
+    "file:/home/nveshaan/Desktop/GATE_DA_2027_Notes.pdf",
     "copilot/skills/obsidian-bases/SKILL.md",
     "copilot/skills/obsidian-bases/LICENSE",
     "copilot/skills/obsidian-bases/references/EXAMPLES.md",
@@ -239,11 +241,9 @@
     "copilot/skills/obsidian-markdown",
     "copilot/skills",
     "copilot",
-    "file:/home/nveshaan/Desktop/GATE_DA_2027_Notes.pdf",
     "file:/home/nveshaan/Desktop/Gate DA 2025 Summary.pdf",
     "Rank and Nullity.md",
     "Matrix.md",
-    "Singular Value Decomposition.md",
     "Partition Matrix.md",
     "Vector Spaces.md",
     "Projections.md",
@@ -259,7 +259,6 @@
     "Positive Definite Matrix.md",
     "Quadratic Form.md",
     "Symmetric Matrix.md",
-    "Sample Space, Events, Axioms.md",
     "Untitled.canvas"
   ]
 }
