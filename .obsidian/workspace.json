@@ -14,34 +14,46 @@
               "type": "pdf",
               "state": {
                 "file": "file:/home/nveshaan/Desktop/GATE_DA_2027_Notes.pdf",
-                "page": 45,
-                "left": 5,
-                "top": 720,
-                "zoom": 1
+                "page": 5,
+                "left": -20,
+                "top": 666,
+                "zoom": 0.7383129842291645
               },
               "icon": "lucide-file-text",
               "title": "GATE_DA_2027_Notes"
             }
-          },
+          }
+        ]
+      },
+      {
+        "id": "8fa18d511d589ee2",
+        "type": "tabs",
+        "children": [
           {
-            "id": "08816366755235a3",
+            "id": "17d92ca6025231a6",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "claudian-view",
               "state": {
-                "file": "Projections.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1798606995285-j508e8g",
+                      "conversationId": "conv-1798607055949-w10af05cl"
+                    }
+                  ],
+                  "activeTabId": "tab-1798606995285-j508e8g",
+                  "expandedTitleTabIds": [
+                    "tab-1798606995285-j508e8g"
+                  ]
+                }
               },
-              "icon": "lucide-file",
-              "title": "Projections"
+              "icon": "bot",
+              "title": "Claudian"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -103,8 +115,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "b901e32563dd70b5",
@@ -206,15 +217,36 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "codex-panel:Open panel": false,
+      "realclaudian:Open Claudian": false
     }
   },
-  "active": "08816366755235a3",
+  "active": "17d92ca6025231a6",
   "lastOpenFiles": [
+    "copilot/skills/obsidian-bases/SKILL.md",
+    "copilot/skills/obsidian-bases/LICENSE",
+    "copilot/skills/obsidian-bases/references/EXAMPLES.md",
+    "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
+    "copilot/skills/obsidian-bases/references",
+    "copilot/skills/obsidian-bases",
+    "copilot/skills/obsidian-markdown/SKILL.md",
+    "copilot/skills/obsidian-markdown/LICENSE",
+    "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
+    "copilot/skills/obsidian-markdown/references/EMBEDS.md",
+    "copilot/skills/obsidian-markdown/references/CALLOUTS.md",
+    "copilot/skills/obsidian-markdown/references",
+    "copilot/skills/obsidian-markdown",
+    "copilot/skills",
+    "copilot",
     "file:/home/nveshaan/Desktop/GATE_DA_2027_Notes.pdf",
-    "Projections.md",
-    "Matrix.md",
+    "file:/home/nveshaan/Desktop/Gate DA 2025 Summary.pdf",
     "Rank and Nullity.md",
+    "Matrix.md",
+    "Singular Value Decomposition.md",
+    "Partition Matrix.md",
+    "Vector Spaces.md",
+    "Projections.md",
     "Change of Basis.md",
     "Covariance and Correlation.md",
     "Eigenvalues & Eigenvectors.md",
@@ -227,22 +259,7 @@
     "Positive Definite Matrix.md",
     "Quadratic Form.md",
     "Symmetric Matrix.md",
-    "Vector Spaces.md",
     "Sample Space, Events, Axioms.md",
-    "Permutations and Combinations.md",
-    "plan.md",
-    "README.md",
-    "s11263-008-0195-8.pdf",
-    "thesis_proposal_ctcf_gnn_ssl.pdf",
-    "thesis_proposal_ctcf_variant.pdf",
-    "PDSA_Notes.pdf",
-    "thesis_proposal_dna_llm.pdf",
-    "thesis_proposal_spot_rewiring.pdf",
-    "thesis_proposal_penn.pdf",
-    "Symmetric Matric.md",
-    "Real Symmetric Matric.md",
-    "thesis_proposal_ssl_gnn.pdf",
-    "thesis_proposal_hypermsde.pdf",
     "Untitled.canvas"
   ]
 }
